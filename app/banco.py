@@ -1,0 +1,3 @@
+livros = []
+
+avaliacoes = []
